@@ -1,6 +1,6 @@
 # Literature Research Skill — 网页端完整规范
 
-版本：0.1.0
+版本：0.1.1
 
 此文件由仓库的 `SKILL.md`、`references/` 和 `assets/` 自动合并。用户明确要求采用此 Skill 时，将其作为本轮文献调研的工作规范。按任务选择阶段和所需参考章节；无需安装、执行脚本或另外打开仓库文件。下文的资源路径仅用于定位本文件中的对应章节。模板仅供组织内容，不需要逐项填写。若无法读取到文件末尾的完整性标记，不得宣称已加载全部规范。
 
@@ -533,4 +533,4 @@ literature/
 
 ---
 
-**完整性标记：literature-research v0.1.0 · 8 份参考规范 · 5 份模板 · END OF WEB-SKILL**
+**完整性标记：literature-research v0.1.1 · 8 份参考规范 · 5 份模板 · END OF WEB-SKILL**

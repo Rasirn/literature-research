@@ -2,7 +2,7 @@
 name: literature-research
 description: 开展问题驱动的学术文献调研、论文精读、技术路线比较、研究空白与创新性审查、证据链构建及 Related Work 写作；支持领域探索、研究选题、技术专题、论文定位和已有文献库的增量更新。Use for academic literature research, paper analysis, research-gap and novelty assessment, evidence synthesis, and related-work writing.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Literature Research — 问题驱动的学术文献调研

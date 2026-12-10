@@ -31,8 +31,10 @@ def validate(root: Path = ROOT) -> list[str]:
     for rel in RESOURCES:
         if f"]({rel})" not in body:
             errors.append(f"Resource not linked from SKILL.md: {rel}")
-    link = re.compile(r"\[[^\]\n]+\]\(([^)\s]+\.md)\)")
-    for rel in ("SKILL.md", "README.md", *RESOURCES):
+    link = re.compile(r"\[[^\]\n]+\]\(([^)\s]+\.(?:md|bib|svg|png))(?:#[^)\s]*)?\)")
+    docs = ("SKILL.md", "README.md", "CONTRIBUTING.md", *RESOURCES,
+            *(p.relative_to(root).as_posix() for p in (root / "examples").rglob("*.md")))
+    for rel in docs:
         p = root / rel
         if not p.is_file():
             errors.append(f"Missing {rel}")
